@@ -1,0 +1,11 @@
+target/
+logs/
+exports/
+*.log
+*.csv
+statistics_*.json
+.env
+.idea/
+*.iml
+.vscode/
+.DS_Store

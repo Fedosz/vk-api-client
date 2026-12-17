@@ -1,0 +1,5 @@
+package vk.dto;
+
+import java.util.List;
+
+public record WallResponse(int count, List<Post> items) {}
